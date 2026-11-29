@@ -1,7 +1,7 @@
 {
   "appSettings": {
     "appName": "RASP Viewer",
-    "appVersion": "0.03.12",
+    "appVersion": "0.03.13",
     "trimAirspeed": 38,
     "planAccelerator": 70,
     "initialOverlayOpacity": 0.5,

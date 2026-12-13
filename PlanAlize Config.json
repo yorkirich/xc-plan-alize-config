@@ -14,6 +14,8 @@
     "triangleSpeedFactor": 85,
     "overlayTransition": "block",
     "maxVerticalSpeedThreshold": 50,
+    "airspaceVerticalToleranceM": 30.48,
+    "airspaceVerticalToleranceDownM": 0,
     "maxSimultaneousReplay": 10,
     "maxCacheSize": 25,
     "swTileCacheMaxEntries": 300,

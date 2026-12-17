@@ -1055,7 +1055,7 @@
     }
   },
   "routeDifficulty": {
-    "_about": "Route difficulty (PG Plan-Alize docs/plans/route-difficulty.md). model: fitted with scripts/calibration/routeFit.mjs --set appQ; factors multiply the landing rate. segments: the rules the model was fitted with; change them only with a refit. Missing or bad values fall back to the app's built-in ones.",
+    "_about": "Route difficulty (PG Plan-Alize docs/plans/route-difficulty.md). model: fitted with scripts/calibration/routeFit.mjs --set appQ; factors multiply the landing rate. segments: the rules the model was fitted with; change them only with a refit. The app has no built-in values: if this block is missing or invalid, route difficulty is off (the browser console lists what to fix).",
     "model": {
       "fitted": "2026-12-17",
       "basePer100km": 0.44397,
@@ -1067,7 +1067,7 @@
       "awayKm": 5, "minSegKm": 10, "windCompKmh": 5,
       "wstarBands": [1, 2, 3], "heightBands": [500, 1000, 1500],
       "cuCorrM": -200, "hgliderCorrM": 350, "ratioBands": [6, 10],
-      "endOfDayWstar": 1, "endOfDayFromHour": 15
+      "endOfDayWstar": 1, "endOfDayFromHour": 15, "sampleKm": 2
     }
   }
 }

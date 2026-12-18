@@ -1053,21 +1053,5 @@
       "showDistanceSelector": true,
       "showTriangleButton": true
     }
-  },
-  "routeDifficulty": {
-    "_about": "Route difficulty (PG Plan-Alize docs/plans/route-difficulty.md). model: fitted with scripts/calibration/routeFit.mjs --set appQ; factors multiply the landing rate. segments: the rules the model was fitted with; change them only with a refit. The app has no built-in values: if this block is missing or invalid, route difficulty is off (the browser console lists what to fix).",
-    "model": {
-      "fitted": "2026-12-17",
-      "basePer100km": 0.53895,
-      "factors": { "endOfDay": 2.3134, "wstarLe1": 4.1581, "wstar1to2": 2.2710, "crosswind": 1.8876 },
-      "crosswindKmh": 10,
-      "away": { "strong": 0.91, "weak": 0.76, "unknown": 0.87 }
-    },
-    "segments": {
-      "awayKm": 5, "minSegKm": 10, "windCompKmh": 5,
-      "wstarBands": [1, 2, 3], "heightBands": [500, 1000, 1500],
-      "cuCorrM": -200, "hgliderCorrM": 350, "ratioBands": [6, 10],
-      "endOfDayWstar": 1, "endOfDayFromHour": 15, "sampleKm": 2
-    }
   }
 }
